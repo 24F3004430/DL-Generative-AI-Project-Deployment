@@ -1,0 +1,10 @@
+# gradio is NOT listed: the Space installs it from sdk_version in README.md
+torch
+torchvision
+segmentation-models-pytorch
+timm
+opencv-python-headless
+numpy<2
+Pillow
+wandb
+pydantic==2.10.6   # gradio 5.9.1 crashes on its API page with newer pydantic
